@@ -1,1 +1,1 @@
-Download: https://github.com/slisson/mps-all/wiki
+Releases: https://github.com/slisson/mps-all/wiki#releases
